@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito Sans";
+}
+header {
+  display: flex;
+  padding: 10px;
+}
+input[type="search"] {
+  background: #4caf50;
+  border: none;
+  outline: none;
+  width: 850px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+::placeholder {
+  color: green;
+  text-align: center;
+}
+.flex {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+.reg {
+  background-color: #4caf50;
+  color: white;
+  margin: 30px 30px;
+  border: none;
+  width: 100px;
+  height: 35px;
+  border-radius: 8px;
+}
+nav ul li {
+  display: inline-flex;
+  padding: 10px;
+  align-items: center;
+  margin: 0px 30px;
+}
+nav ul li a {
+  text-decoration: none;
+  list-style: none;
+  color: black;
+}
+
+.msgs {
+  background-color: #28a745;
+  padding: 10px;
+  width: 350px;
+  visibility: hidden;
+  position: relative;
+}
+.msg {
+  padding: 10px;
+  font-size: 15px;
+}
+.orders-list {
+  padding: 10px;
+}
+.open-box {
+  visibility: visible;
+  top: 150px;
+  left: 1000px;
+  position: absolute;
+  z-index: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+.sec1 {
+  display: flex;
+  gap: 20px;
+}
+.align {
+  text-align: center;
+  margin: 50px;
+}
+.img,
+.para {
+  margin: 20px;
+}
+.cate {
+  margin: 20px;
+}
+label {
+  margin: 10px;
+}
+#tips {
+  width: 150px;
+  margin: 10px;
+  border-radius: 5px;
+  height: 30px;
+}
+.pics {
+  display: flex;
+  font-size: 10px;
+  flex-direction: column;
+}
+.post-img {
+  display: flex;
+  margin: 10px;
+}
+.post-txt {
+  margin: 10px;
+}
+
+/* footer */
+footer {
+  background-color: orange;
+}
+.foot-sec {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+.txt-f {
+  margin: 10px;
+}
+.fab {
+  text-align: center;
+  margin-left: 10px;
+}
+.copy {
+  text-align: center;
+}

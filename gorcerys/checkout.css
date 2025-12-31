@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito Sans";
+}
+header {
+  display: flex;
+  padding: 10px;
+}
+input[type="search"] {
+  background: #4caf50;
+  border: none;
+  outline: none;
+  width: 850px;
+  height: 50px;
+  border-radius: 10px;
+  font-size: 20px;
+}
+::placeholder {
+  color: green;
+  text-align: center;
+}
+.flex {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+.reg {
+  background-color: #4caf50;
+  color: white;
+  margin: 30px 30px;
+  border: none;
+  width: 100px;
+  height: 35px;
+  border-radius: 8px;
+}
+nav ul li {
+  display: inline-flex;
+  padding: 10px;
+  align-items: center;
+  margin: 0px 30px;
+}
+nav ul li a {
+  text-decoration: none;
+  list-style: none;
+  color: black;
+}
+.fa-heart {
+  position: relative;
+}
+.bar {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background-color: red;
+  border-radius: 50px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid white;
+}
+.msgs {
+  background-color: #28a745;
+  padding: 10px;
+  width: 350px;
+  visibility: hidden;
+  position: relative;
+}
+.msg {
+  padding: 10px;
+  font-size: 15px;
+}
+.orders-list {
+  padding: 10px;
+}
+.open-box {
+  visibility: visible;
+  top: 150px;
+  left: 1000px;
+  position: absolute;
+  z-index: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+/* product Info */
+.product-infos {
+  display: flex;
+  gap: 30px;
+}
+.dt1 {
+  margin: 30px;
+}
+.co {
+  background-color: #157719;
+  box-shadow: 1px 1px 1px gray;
+  border-radius: 5px;
+  margin: 20px 20px 30px 30px;
+  width: 100px;
+  height: 30px;
+  font-weight: bold;
+}
+.adc {
+  border: 1px gray solid;
+  color: rgb(170, 170, 38);
+  border-radius: 5px;
+  margin: 20px 20px 10px 30px;
+  width: 100px;
+  height: 30px;
+  font-weight: bold;
+}
+.carts {
+  background-color: #4caf50;
+  width: 500px;
+  margin: 20px;
+}
+.desc {
+  background-color: #28a745;
+  padding: 30px;
+  border-radius: 5px;
+}
+.desp {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 10px;
+}
+/* cards */
+
+.gorcery-card {
+  margin: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  justify-content: space-around;
+}
+.grid {
+  background-color: beige;
+  border-radius: 9px;
+  text-align: left;
+  width: 180px;
+  box-shadow: 3px 3px 3px gray;
+}
+.line {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0px;
+}
+.fs,
+.pt,
+.pr {
+  margin: 5px;
+}
+.add {
+  border-radius: 10px;
+  width: 50px;
+  border: 1px black solid;
+}
+
+.gorcery-img {
+  height: 120px;
+  width: 180px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #28a745;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-align: center;
+}
+.like {
+  position: absolute;
+  top: 10px;
+  left: 150px;
+  color: #28a745;
+  font-size: 30px;
+  font-weight: bold;
+}
+/* footer */
+footer {
+  background-color: orange;
+}
+.foot-sec {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+.txt-f {
+  margin: 10px;
+}
+.fab {
+  text-align: center;
+  margin-left: 10px;
+}
+.copy {
+  text-align: center;
+}
